@@ -1,0 +1,7 @@
+# Place overlay for a children's hospital, loaded after the robot profile (v1.yaml or v2.yaml).
+# Only the sections that differ at this place. Nothing a child says leaves the robot: cloud mode is
+# refused here (semubot-software/docs/adr/0002-privacy.md).
+
+semu_brain_node:
+  ros__parameters:
+    cloud_enabled: false

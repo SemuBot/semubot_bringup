@@ -17,6 +17,8 @@ setup(
 
         (os.path.join('share', package_name, 'config', 'profiles'),
             glob('config/profiles/*.yaml')),
+        (os.path.join('share', package_name, 'config', 'places'),
+            glob('config/places/*.yaml')),
     ],
 
     install_requires=['setuptools'],
